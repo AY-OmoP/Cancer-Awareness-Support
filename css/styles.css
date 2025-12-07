@@ -1,0 +1,140 @@
+:root {
+  --accent: #d97706; /* warm accent */
+  --muted: #6b7280;
+  --bg: #fff;
+  --max-width: 1100px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  margin: 0;
+  color: #111;
+  background: var(--bg);
+}
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1514537099920-59c0b5e9d2f3?q=80&w=1600&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  height: 42vh;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+  max-width: 90%;
+}
+.hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.4rem, 3vw, 2.4rem);
+}
+.hero p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 2rem;
+}
+.intro {
+  grid-column: 1/-1;
+}
+.contact {
+  background: #f9fafb;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.contact label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.contact input,
+.contact textarea {
+  padding: 0.6rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.contact button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.contact .note {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.75rem;
+}
+.status {
+  margin: 0.4rem 0 0;
+  font-weight: 600;
+}
+
+.quotes {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #eef2ff;
+}
+.quote-card {
+  padding: 1rem;
+  border-left: 4px solid var(--accent);
+  background: linear-gradient(180deg, #fff, #f8fafc);
+  border-radius: 4px;
+}
+blockquote {
+  margin: 0;
+  font-style: italic;
+}
+cite {
+  display: block;
+  text-align: right;
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+button#newQuote {
+  margin-top: 0.6rem;
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid #f3f4f6;
+  margin-top: 2rem;
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

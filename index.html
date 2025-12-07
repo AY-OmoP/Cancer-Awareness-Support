@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cancer Awareness & Support</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-overlay">
+        <h1>Cancer Awareness & Support</h1>
+        <p>Together we raise awareness, support survivors, and offer hope.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="intro">
+        <h2>Our Mission</h2>
+        <p>
+          We provide information, resources, and a supportive community for
+          patients, survivors, and caregivers.
+        </p>
+      </section>
+
+      <section class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm" novalidate>
+          <label>
+            Name
+            <input type="text" id="name" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Send Message</button>
+          <p id="formStatus" class="status" aria-live="polite"></p>
+        </form>
+        <p class="note">
+          This form doesn't submit to a server — it's a demo. Use your email
+          client to actually contact us.
+        </p>
+      </section>
+
+      <section class="quotes">
+        <h2>Words of Hope</h2>
+        <div id="quoteCard" class="quote-card">
+          <blockquote id="quoteText">Loading inspiring quote...</blockquote>
+          <cite id="quoteAuthor"></cite>
+        </div>
+        <button id="newQuote">Fetch New Quote</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Cancer Awareness & Support — Demo</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
